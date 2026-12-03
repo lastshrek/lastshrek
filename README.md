@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://x.com/lastshrek"><img src="https://img.shields.io/badge/-X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
   <a href="mailto:dev@wotota.com"><img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://music.poche.pink"><img src="https://img.shields.io/badge/-Blog-6f42c1?style=flat-square&logo=rss&logoColor=white" alt="Blog"></a>
+  <a href="https://poche.pink"><img src="https://img.shields.io/badge/-%E4%B8%AA%E4%BA%BA%E4%B8%BB%E9%A1%B5-6f42c1?style=flat-square&logo=link&logoColor=white" alt="个人主页"></a>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=lastshrek" alt="Profile views" />
 </p>
 
@@ -25,8 +25,14 @@
 ### 精选项目
 
 - [PoTunes](https://github.com/lastshrek/PoTunes) — 破车推荐音乐播放器 iOS 版，Swift / Objective-C，⭐11
-- [live-auto-recorder](https://github.com/lastshrek/live-auto-recorder) — 直播自动监控与原画录制，Electron + FFmpeg
+- [Potunes-2021](https://github.com/lastshrek/Potunes-2021) — 基于 SwiftUI 的 2021 版
+- [PoTunes-Android](https://github.com/lastshrek/PoTunes-Android) — Android 版
+- [Poche-for-Mac](https://github.com/lastshrek/Poche-for-Mac) — macOS 客户端
+- [live-auto-recorder](https://github.com/lastshrek/live-auto-recorder) — 直播自动监控与原画录制，Electron + FFmpeg，⭐1
+- [flutter_image_cropper](https://github.com/lastshrek/flutter_image_cropper) — Flutter 图片裁剪插件，支持 Android / iOS
+- [KakaJSON](https://github.com/lastshrek/KakaJSON) — Swift 里 JSON 与模型的快速互转
+- [NeteaseCloudMusicApiBackup](https://github.com/lastshrek/NeteaseCloudMusicApiBackup) — PoTunes 增强版网易云音乐 API
 
 ---
 
-<p align="center">博客：<a href="https://music.poche.pink">music.poche.pink</a> · 统计卡片主题 github-dark</p>
+<p align="center">个人主页：<a href="https://poche.pink">poche.pink</a> · 统计卡片主题 github-dark</p>

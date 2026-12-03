@@ -24,14 +24,11 @@
 
 ### 精选项目
 
-- [PoTunes](https://github.com/lastshrek/PoTunes) — 破车推荐音乐播放器 iOS 版，Swift / Objective-C，⭐11
-- [Potunes-2021](https://github.com/lastshrek/Potunes-2021) — 基于 SwiftUI 的 2021 版
-- [PoTunes-Android](https://github.com/lastshrek/PoTunes-Android) — Android 版
-- [Poche-for-Mac](https://github.com/lastshrek/Poche-for-Mac) — macOS 客户端
-- [live-auto-recorder](https://github.com/lastshrek/live-auto-recorder) — 直播自动监控与原画录制，Electron + FFmpeg，⭐1
-- [flutter_image_cropper](https://github.com/lastshrek/flutter_image_cropper) — Flutter 图片裁剪插件，支持 Android / iOS
-- [KakaJSON](https://github.com/lastshrek/KakaJSON) — Swift 里 JSON 与模型的快速互转
-- [NeteaseCloudMusicApiBackup](https://github.com/lastshrek/NeteaseCloudMusicApiBackup) — PoTunes 增强版网易云音乐 API
+- [Potunes](https://github.com/lastshrek/PoTunes) — 破车推荐音乐播放器 iOS 版，Objective-C，⭐11
+- [live-auto-recorder](https://github.com/lastshrek/live-auto-recorder) — 抖音直播自动监控与原画录制，Electron + FFmpeg，⭐1
+- [t3code-relay](https://github.com/lastshrek/t3code-relay) — T3 Code 定制版：把本机编码智能体接到同一界面，手机端审批跟进，TypeScript
+- [screenshots](https://github.com/lastshrek/screenshots) — Electron + React 截图插件，fork 自 nashaofu/screenshots
+- [RapooMT760Mini-Driver-Mac](https://github.com/lastshrek/RapooMT760Mini-Driver-Mac) — 雷柏 MT760 mini 免驱动：软件切换 2.4G / 蓝牙信道 + 按键自定义，Swift
 
 ---
 

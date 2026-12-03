@@ -1,5 +1,5 @@
 <h1 align="center">Purchas Raul</h1>
-<p align="center">iOS · Vue · Node.js 开发者 ｜ Tianjin, China</p>
+<p align="center">iOS · Vue · Node.js 开发者 ｜ 天津，中国</p>
 
 <p align="center">
   <a href="https://x.com/lastshrek"><img src="https://img.shields.io/badge/-X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
